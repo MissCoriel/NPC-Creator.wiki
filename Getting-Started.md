@@ -1,5 +1,5 @@
 # Getting to Know the Main Window
-![Main Window](https://imgur.com/a/oVHZJhI)
+![Main Window](imgur.com/a/oVHZJhI)
 ## 1. NPC System Name
 This area contains a pulldown textbox and the **<-Create or Load NPC Folder**.  The **System Name** of your NPC is used in two ways:
 1. Creates the project folder
