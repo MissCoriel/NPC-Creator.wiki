@@ -1,5 +1,5 @@
 # Getting to Know the Main Window
-![Main Window](imgur.com/a/oVHZJhI)
+![Main Window](https://i.imgur.com/Bx8tGNB.png)
 ## 1. NPC System Name
 This area contains a pulldown textbox and the **<-Create or Load NPC Folder**.  The **System Name** of your NPC is used in two ways:
 1. Creates the project folder
@@ -33,4 +33,4 @@ Takes all data and creates your content.json for your mod.  It will detect if yo
 ### About
 Contains version information.
 
-![Completed Main Window](https://imgur.com/QBUwmY6)
+![Completed Main Window](https://i.imgur.com/QBUwmY6.png)
