@@ -34,3 +34,13 @@ Takes all data and creates your content.json for your mod.  It will detect if yo
 Contains version information.
 
 ![Completed Main Window](https://i.imgur.com/QBUwmY6.png)
+# Creating Your NPC
+NPC Creation begins with the **System Name** type in the Name you wish to call your project and Click **Creator or Load NPC Folder**.  When this happens, your NPC's project structure will be made.  After creation, you will be taken to the NPCDispositions Window.  See **NPCDispositions** for details.
+One your disposition has been made, the project details will display.  Upload your spritesheet and portraits using the **Images** section at the bottom to complete the basics of the project.  
+## Gift Tastes
+Take the time to customize the Gift Taste Dialogue.  Do not use any dialogue chat codes useable in the Dialogue Boutique.. they need to be kept simple.  Afterwards, use the *Item List* to select various likes, dislikes, loves, and hates.  If you do not add any items, the game will refer to all universal defaults.  Gift Tastes save each time you add or remove an item from the various lists.
+## Engagement Dialogue
+If your NPC is datable, take time to customize your **Engagement Dialogue**.  You may use dialogue chat codes to enhance the dialogue.
+
+## Basics Complete
+This is enough to cause your NPC to appear in game.  Click **Create Content.json** to form your content.json.
