@@ -24,5 +24,5 @@ _Note_: Event Studio creates a temp file of all present actors for the Event so 
 If you selected to start a **Sub Event** you would of been taken straight here.  Using the buttons in the Event Commands group, you can assemble events by adding them to the list.  You may delete and clone commands with the appropriate buttons on the right side.  You may also move single commands up and down to fine tune your commands.  When you have finished your Event, press **Complete Event** to be taken back to the Main Studio Window.
 Your event will appear in the list and you may Start a new event or Save the file.
 * _ToDO: Explain each button_
-
+![](https://i.imgur.com/ky8tkUP.png)
 **IMPORTANT**: If you intend to use these event files, you must name the files after the map they are to be used on (_Example: BusStop.json_).  When placed in your NPC's _assets/Events_ folder, they will take the file name and build the patches according to the filename.
