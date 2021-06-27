@@ -1,3 +1,5 @@
+Before we begin using NPC Creator, you should already have extracted all of the `content` folder from your `Stardew Valley` folder.  Place the extracted `content` folder to a place where it is easy to access.  Naviagate to `Maps/springobject.png` and paste a copy of the image in the `Common Data` folder for NPC Creator.  This will add images for certain event commands.
+
 # Getting to Know the Main Window
 ![Main Window](https://i.imgur.com/Bx8tGNB.png)
 ## 1. NPC System Name
