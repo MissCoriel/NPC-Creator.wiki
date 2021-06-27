@@ -91,7 +91,7 @@ Used to send mail in the FarmHouse.  If used, the event must be `null`.
 
 ## 3. Event Commands
 Once your conditions are met, you will need to click **Begin Main Event** and set up the initial commands with it's interface.
-![](https://i.imgur.com/YEosl7M.png)
+![](https://i.imgur.com/6qmEm0J.png)
 * **Event Music** - Contains a list of Music IDs you can play in an event.
 * **Can be Skipped** - Adds the _skippable_ command to the event to make it skippable.
 * **Starting Viewport** - Where the camera starts in the event.
@@ -101,6 +101,89 @@ _Note_: Event Studio creates a temp file of all present actors for the Event so 
 
 If you selected to start a **Sub Event** you would of been taken straight here.  Using the buttons in the Event Commands group, you can assemble events by adding them to the list.  You may delete and clone commands with the appropriate buttons on the right side.  You may also move single commands up and down to fine tune your commands.  When you have finished your Event, press **Complete Event** to be taken back to the Main Studio Window.
 Your event will appear in the list and you may Start a new event or Save the file.
+### Add Big Prop
+This Command adds an object to the Event Map at the coordinates specified.  Uses craftables.png
+### Add Conversation Topic
+Create a Conversation Topic of your own.  If you do not set a day, the topic will last 7 days.  NPCs must have the name of the topic in their dialogue.
+### Add Cooking Recipe
+Add the stated Cooking Recipe to the farmer.
+### Add Crafting Recipe
+Add the stated Crafting Recipe to the farmer.
+### Create Lantern
+Add a light source to the sprite of your choice to a specified part of the map.  Uses springobjects.png
+### Add Mail Received
+Puts a `mailID` within you `mailReceived` list.
+### Add Object
+Places an object into the event.  Uses springobjects.png
+### Add Quest
+Adds the quest ID you state.  **NOTE:** NPC Creator does not handle quest modding.. use at your own risk!!
+### Temporary Actor
+Add a temporary actor to the event.
+### Place Item on Table
+Place an item on a table with specified coordinates.  If at the farmhouse, it will place the item on the default table.
+### Advanced Movement
+Command a NPC to walk in a complex pattern, can be looped.
+### Change Ambient Light
+Change how the lighting looks in the event.  The variables are subtractive.
+### Animate Actor
+Animates an NPC, Opens a small animation studio.
+### Attach NPC to Temp Sprite
+Places an NPC with the most recent Temporary Sprite
+### Change Location
+Switch the map in the event.
+### Change Map Tile
+Switches Map tile to something else. This is an Advanced control.
+### Change Actor Portrait and Sprite
+Changes the selected NPC's Portrait and Spritesheet to the designated keyword.
+### Change to Temporary Map
+Switches the event to a temporary map.
+### Start Cutscene
+Starts a special scripted event.  This is an advanced control and NPC Creator cannot create cutscenes.
+### Activate Action
+Target coordinates will simulate the player pressing the action button.  Can be used to open doors.
+### Emote
+Shows an emoticon on top of NPC or farmer.
+### End Event
+This is a collection of the various ways to end an event.
+### Change Farmer Eyes
+Set how you wish the farmer's eyes to look for a small amount of time.
+### Change Actor Facing
+Sets the direction in which the NPC or farmer is facing.
+### Fade in Scene
+Blinks to black and fades in.
+### Eat a Food
+Farmer consumes whatever item ID is given.
+### Event Fork
+If condition met, forks to a subevent.
+### Add Friendship points
+Manually add more FP to a NPC.
+### Global Fade
+Fades to black, then blinks back
+### Global Fade to Clear
+Fades to black, if given a fade in time, will fade in at the set time.
+### Create Screen Glow
+Screen Glows at the color given for a given amount of time.
+### Stop all Actors
+Stops all movement.
+### Hold Item Over Head.
+This isn't supposed to be there.. I'll delete it later.. It can only work for specific things and isn't useful outside of vanilla.
+### Jump
+Causes NPC or farmer to jump
+### Make Map Props Invisible
+The object within the given coordinates will become invisible
+### Mail a Letter
+Puts the given Mail ID into the mail to read.
+### Create a Message Box
+Creates dialogue that is not attached to any NPC.  Not all Dialogue codes work with it.
+### Move Actor
+Moves NPC or farmer
+### Insert Pause
+Holds commands for the given miliseconds.
+### Play Music
+Plays music
+### Play Sound FX
+Plays sound fx
+
 * _ToDO: Explain each button_
 ![](https://i.imgur.com/ky8tkUP.png)
 **IMPORTANT**: If you intend to use these event files, you must name the files after the map they are to be used on (_Example: BusStop.json_).  When placed in your NPC's _assets/Events_ folder, they will take the file name and build the patches according to the filename.
