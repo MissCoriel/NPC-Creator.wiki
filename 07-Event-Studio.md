@@ -1,4 +1,4 @@
-![](https://i.imgur.com/qOqgw6R.png)
+![](https://i.imgur.com/Pv7WGwm.png)
 The Event Studio doesn't initially look like much as it is waiting for you to create events.  Click **Start New Event** to Begin.  When you've completed all your events for the file, click **Save Event File**.
 _Note_:  Event Studio is standalone and doesn't need a loaded NPC to run.  To place events in with a NPC, you must save the files in their _assets/Events_ folder.
 ![](https://i.imgur.com/SkU5UY5.png)
