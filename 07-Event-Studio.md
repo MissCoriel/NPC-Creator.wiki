@@ -1,5 +1,20 @@
-![](https://i.imgur.com/Pv7WGwm.png)
-The Event Studio doesn't initially look like much as it is waiting for you to create events.  Click **Start New Event** to Begin.  When you've completed all your events for the file, click **Save Event File**.
+![](https://i.imgur.com/ccN6XYR.png)
+
+The Event Studio loads, edits and saves events in json format. The Studio itself is just a box that holds completed events.  Use the buttons on the bottom to engage various controls:
+## 1. Start New Event
+This control opens the event studio further to begin construction of a single event.
+## 2. Edit Event
+This control puts the selected event in the window back into the editor for you to edit further.
+## 3. Load Event.json
+This control loads an event json you have completed already.  It will load both `Include` and `Load` type jsons.
+## 4. Load Json from Game
+This control is for loading an event file extracted from an XNB.  You can use this to load vanilla events for editing.
+## 5. Paste Event
+Paste an event in a text field to add to the list.
+## 6. Copy Event to Clipboard
+Copies selected Event to the clipboard so you can paste it elsewhere.
+## 7. Save Event File
+Save the listed Events above into a json that you name.  If you wish to make a set of events for a NPC, you must give the event file the name of the map it represents. (_ex: Farmhouse.json_) 
 _Note_:  Event Studio is standalone and doesn't need a loaded NPC to run.  To place events in with a NPC, you must save the files in their _assets/Events_ folder.
 ![](https://i.imgur.com/SkU5UY5.png)
 ## 1. Event ID
@@ -9,7 +24,70 @@ Once you have clicked **Start New Event**, you will be taken to the Actual Studi
 _NOTE_:You cannot have both IDs at the same time.
 ## 2. Conditions
 Once you have set an ID, click **Begin Event**.  If you placed a Main Event ID, the Conditions Group will open.  You must give the requirements the player has to meet for this Event ID to play.  Each button is self-explanatory and has context windows to help decipher their meaning.
-* _ToDo: Describe each Condition_
+### Dialogue Not in Progress
+This Condition checks for `Conversation Topics`.  These are special flags that give some NPCs something particular to say from events and can last several days before expiring.  `Introduction` is an example of a conversation topic.
+### Not a Festival Day
+This condition checks to see if today has a festival or not.  If not, then the condition is met.
+### No Festival in X Days
+Checks how many days it will be before the next festival.  If the number of days is greater than the condition's given amount, then the condition is met.
+### Not these days of Week
+This condition checks for the listed days.  If the game day is **not** one of the listed days, the condition is met.
+### Percent Chance
+This condition generates a roll.  If the roll is successful, the condition is met.
+### NPC is Invisible
+Checks NPC to see if they are invisible.  If so, the condition is met.
+### Weather Condition
+Checks if the day is `sunny` or `rainy`.  If the weather matches the condition, then the condition is met.
+### Must Be X Year
+Checks the Game Year.  If the Year is the given number, then the condition is met.
+### Not This Season
+Checks the season, if the current season is **not** the season in the condition, then the condition is met.
+### Dating NPC
+Checks to see if the farmer is dating the given NPC.  If so, the condition is met.
+### Finished Joja Warehouse
+Checks to see if you completed the Joja Warehouse.  If so, the condition is met.
+### FarmHouse w/ 2 Upgrades
+Checks to see if you acquired at least two upgrades for your home.  If so, the condition is met.
+### Must Have X Money
+Farmer must have the stated amount of gold with them in order to meet the conditions of this event.
+### Married to NPC
+Checks to see if the farmer is married to the given NPC.  If so, the condition is met.
+### Secret Note Seen
+Checks to see if you've read a secret note by it's ID.  If so, the condition is met.
+### Farmer is X,Y
+Checks to see if the farmer is in specific coordinates.  If so, the condition is met.
+### Bottom of Mine X Times
+Checks how many times the farmer has made it to the bottom of the mines.  If the amount equals the stated amount, the condition is met.
+### X Open Inv Slots
+Checks how many inventory slots are open within the farmer's inventory.  If the amount match the stated amount, the condition is met.
+### Has Seen Event
+Checks what event IDs are listed in `seenEvents`.  If the ID stated is within the list, the condition is met.
+### Has X Friendship Points
+Checks the stated NPC's friendship points.  If the NPC's FP matches the condition, the condition is met.
+### Farmer Gender
+Checks the farmer's gender.  If it matches the gender stated, the condition is met.
+###Has Item in Inventory
+Checks farmer's inventory for stated Item ID.  If found, the condition is met.
+### Played more than X Days
+Checks how long the player has played in game days.  If the days equal the stated amount, the condition is met.
+### Has Not Seen Event
+Checks for an Event ID in the `seenEvents`.  If the ID is **not** in the list, the condition is met.
+### Not Recieved Mail ID
+Checks `mailReceived` for the stated Mail ID.  If the ID is **not** in the list, the condition is met.
+### Not Married to NPC
+Checks to see if the farmer is **not** married to the stated NPC.  If not, the condition is met.
+### NPC is Present
+Checks to see if the stated NPC is in the same map as the event.  If so, the condition is met.
+### Has Response ID
+Checks `questionsAnswered` for the stated ID.  If the ID is found, the condition is met.
+### Shipped X Items
+Checks to see if the farmer has shipped a given amount of a given item.  If this is true, the condition is met.
+### Time Frame
+States the time where the event can be played.  If the game time is between the stated time frame, the condition is met.
+### Day in Season
+If the current game day is the stated day in the season, the condition is met.
+### Mail a Letter
+Used to send mail in the FarmHouse.  If used, the event must be `null`.
 
 ## 3. Event Commands
 Once your conditions are met, you will need to click **Begin Main Event** and set up the initial commands with it's interface.
